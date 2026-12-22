@@ -1,6 +1,7 @@
 # 印匣 · LocalSeal Kit
 
 [![License](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](LICENSE)
+[![CI](https://github.com/pandaymx/local-seal-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/pandaymx/local-seal-kit/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-blue.svg)](https://pandaymx.github.io/local-seal-kit/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%2F%20Zero%20Upload-brightgreen.svg)](#隐私与安全设计)
 
