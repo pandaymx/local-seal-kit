@@ -1,0 +1,42 @@
+{
+  "name": "local-seal-kit",
+  "description": "印匣 · LocalSeal Kit — 100% 本地离线、零上传的 PDF 合同盖章/脱敏/合并与开发者瑞士军刀 PWA",
+  "private": false,
+  "license": "LicenseRef-MITNC-1.0",
+  "homepage": "https://pandaymx.github.io/local-seal-kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pandaymx/local-seal-kit.git"
+  },
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "dev": "vite --port 4179",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 4179",
+    "test": "bun test",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write ."
+  },
+  "dependencies": {
+    "@jsquash/avif": "^2.1.1",
+    "@jsquash/webp": "^1.5.0",
+    "fflate": "^0.8.4",
+    "lucide-react": "^1.59.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.4.4",
+    "@biomejs/biome": "^2.5.11"
+  }
+}
